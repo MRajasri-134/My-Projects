@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TECH FEST 2026</title>
+
+    <style>
+          
+        *{
+            margin:0;
+            padding:0;
+           box-sizing:border-box;
+        }
+
+        body{
+            background:lightblue;
+        }
+
+        nav{
+            background:#222;
+            color:white;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:15px 10px;
+            position:fixed;
+            width:100%;
+            top:0;
+            
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+        }
+
+        nav ul li{
+            margin-left:20px;
+        }
+
+        nav ul li a{
+            color:white;
+            text-decoration:none;
+          
+        }
+
+        nav ul li a:hover{
+            color:orange;
+        }
+
+        .hero{
+            height:auto;
+           margin-top:120px;
+            background-size:cover;
+            background-position:center;
+            color:black;
+            text-align:center;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+        }
+ 
+
+        .hero h1{
+            font-size:60px;
+        }
+
+        .hero h3{
+            margin:20px 0;
+        }
+
+        .btn{
+            background:orange;
+            color:white;
+            border:none;
+            padding:10px;
+            font-size:18px;
+            margin-top:20px;
+           margin-left:650px;
+            width:100px;
+          
+        }
+
+        section{
+            padding: 80px 50px;
+        }
+ 
+        h2{
+            text-align:center;
+            margin-bottom:30px;
+        }
+        #about{
+              padding:30px 50px;
+      }
+   
+        .about{
+            text-align:center;
+            line-height:1.8;
+        }
+
+      
+        .event-container{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:20px;
+        }
+        .event-container   button{
+                  
+                   width:60px;
+                 background:orange;
+                   height:20px;
+                }
+
+        .card{
+            background:white;
+            width:250px;
+            padding:15px;
+            text-align:center;
+            border-radius:10px;
+            border:1px solid black;
+        }
+
+        .card img{
+            width:100%;
+            height:150px;
+        }
+
+        .gallery{
+            display:grid;
+            grid-template-columns:repeat(3,1fr);
+            gap:15px;
+        }
+
+        .gallery img{
+            width:100%;
+            height:220px;
+           border:1px solid black;
+        }
+
+        .organizers{
+            display:flex;
+            justify-content:center;
+            gap:50px;
+            text-align:center;
+        }
+
+        .organizers img{
+            width:180px;
+            height:180px;
+            border-radius:50%;
+          border:1px solid black;
+           background:white;
+        }
+
+        .reviews{
+            display:flex;
+            gap:20px;
+            justify-content:center;
+        }
+
+        .review{
+            background:white;
+            padding:20px;
+            width:300px;
+            
+        }
+
+        .stats{
+            display:flex;
+            justify-content:space-around;
+            background:black;
+            color:white;
+            padding:50px;
+           
+        }
+
+        table{
+            width:80%;
+            margin:auto;
+            border-collapse:collapse;
+            background:white;
+        }
+
+        table,th,td{
+            border:1px solid black;
+        }
+
+        th,td{
+            padding:12px;
+            text-align:center;
+        }
+
+        form{
+            width:60%;
+            margin:auto;
+            background:white;
+            padding:20px;
+           
+        }
+
+        form input,
+        form select,
+        form textarea{
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+        }
+  
+       .sponsors{
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            flex-wrap:wrap;
+        }
+
+        .sponsors img{
+            width:120px;
+            height:100px;
+             border:1px solid black;
+        }
+
+        details{
+            margin:10px 0;
+            padding:15px;
+        }
+
+        .contact{
+            text-align:center;
+            line-height:2;
+           
+        }
+   
+     #contact{
+   background:white;
+   margin-left:20px;
+   margin-right:20px;
+}
+
+        footer{
+            background:black;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+       .im{
+            border-radius:100%;
+            height:150px;
+            width:200px;
+         }   
+
+    </style>
+</head>
+
+<body>
+
+<nav>
+<img src="task images/a.jfif" class="im">
+<h2 >ADITYA ENGINEERING COLLEGE </h2>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#events">Events</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#register">Register</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero" id="home">
+
+<h1>TECH FEST 2026</h1>
+
+<h3>Innovation • Coding • Creativity</h3>
+
+<p>20 June 2026</p>
+
+<p>College Auditorium</p>
+
+<button class="btn">Register Now</button>
+
+</section>
+
+
+<section id="about">
+
+<h2>About Event</h2>
+
+<div class="about">
+
+<p>
+TechFest is a technical festival organized to encourage
+innovation, technical skills and teamwork among students.
+</p>
+
+<h3>Objectives</h3>
+
+<ul type="none">
+<li>Improve technical knowledge</li>
+<li>Encourage innovation</li>
+<li>Build teamwork skills</li>
+</ul>
+
+<h3>Benefits</h3>
+
+<ul type="none">
+<li>Gain practical experience</li>
+<li>Improve problem solving skills</li>
+<li>Networking opportunities</li>
+<li>Certificates</li>
+</ul>
+
+<h3>Who Can Participate?</h3>
+
+<p>All college students can participate.</p>
+
+</div>
+
+</section>
+
+
+
+<section id="events">
+
+<h2>Featured Events</h2>
+
+<div class="event-container">
+
+<div class="card">
+<img src="task images/ccimg.jfif">
+<h3>Coding Contest</h3
+<p>Duration: 2 Hours</p>
+<button  >Register</button>
+</div>
+
+<div class="card">
+<img src="task images/wb.jfif">
+<h3>Web Design Competition</h3>
+<p>Duration: 3 Hours</p>
+<button >Register</button>
+</div>
+
+<div class="card">
+<img src="task images/qzimg.jfif">
+<h3>Quiz Competition</h3>
+<p>Duration: 1 Hour</p>
+<button >Register</button>
+</div>
+
+<div class="card">
+<img src="task images/pp.jfif">
+<h3>Paper Presentation</h3>
+<p>Duration: 10 Minutes</p>
+<button >Register</button>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="gallery">
+
+<h2>Gallery</h2>
+
+<div class="gallery">
+
+<img src="task images/g1.jfif">
+<img src="task images/g2.jfif">
+<img src="task images/g3.jfif">
+<img src="task images/g4.jfif">
+<img src="task images/g5.jfif">
+<img src="task images/g6.jfif">
+
+</div>
+
+</section>
+
+
+<section>
+
+<h2>Organizers</h2>
+
+<div class="organizers">
+
+<div>
+<img src="task images/fc.jfif">
+<h3>Dr. Raj Kumar</h3>
+<p>Faculty Coordinator</p>
+<p>Professor, CSE</p>
+</div>
+
+<div>
+<img src="task images/sc.jfif">
+<h3>Priya Jain</h3>
+<p>Student Coordinator</p>
+<p>CSE - 3rd Year</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section>
+
+<h2>Testimonials</h2>
+
+<div class="reviews">
+
+<div class="review">
+★★★★★
+<p>Amazing event and great learning experience.</p>
+</div>
+
+<div class="review">
+★★★★★
+<p>Best technical event in our college.</p>
+</div>
+
+<div class="review">
+★★★★★
+<p>Improved my coding skills significantly.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="stats">
+
+<div>
+<h1>500+</h1>
+<p>Participants</p>
+</div>
+
+<div>
+<h1>20+</h1>
+<p>Events</p>
+</div>
+
+<div>
+<h1>15+</h1>
+<p>Organizers</p>
+</div>
+
+<div>
+<h1>10+</h1>
+<p>Sponsors</p>
+</div>
+
+</section>
+
+
+<section>
+
+<h2>Event Schedule</h2>
+
+<table>
+
+<tr>
+<th>Time</th>
+<th>Event</th>
+</tr>
+
+<tr>
+<td>09:00 AM</td>
+<td>Inauguration</td>
+</tr>
+
+<tr>
+<td>10:00 AM</td>
+<td>Coding Contest</td>
+</tr>
+
+<tr>
+<td>12:00 PM</td>
+<td>Web Design</td>
+</tr>
+
+<tr>
+<td>02:00 PM</td>
+<td>Quiz Competition</td>
+</tr>
+
+<tr>
+<td>04:00 PM</td>
+<td>Prize Distribution</td>
+</tr>
+
+</table>
+
+</section>
+
+
+<section id="register">
+
+<h2>Registration Form</h2>
+
+<form>
+
+<input type="text" placeholder="Full Name">
+
+<input type="text" placeholder="Roll Number">
+
+<input type="email" placeholder="Email">
+
+<input type="tel" placeholder="Phone Number">
+
+<select>
+<option>CSE</option>
+<option>ECE</option>
+<option>EEE</option>
+<option>IT</option>
+<option>MECH</option>
+</select>
+ 
+<select>
+<option>Male</option>
+<option>Female</option>
+</select>
+
+<select>
+<option>Coding Contest</option>
+<option>Web Design</option>
+<option>Quiz Competition</option>
+<option>Paper Presentation</option>
+</select>
+
+<textarea rows="5" placeholder="Comments"></textarea>
+
+<button style="display:flex; background:orange; padding:10px;">Submit Registration</button>
+
+</form>
+
+</section>
+
+
+
+<section>
+
+<h2>Sponsors</h2>
+
+<div class="sponsors">
+
+<img src="task images/google.jfif">
+<img src="task images/microsoft.jfif">
+<img src="task images/infosys.jfif">
+<img src="task images/tcs.jfif">
+<img src="task images/wipro.jfif">
+</div>
+
+</section>
+
+
+
+<section>
+
+<h2>FAQ</h2>
+
+<details>
+<summary>Who can participate?</summary>
+<p>All college students.</p>
+</details>
+
+<details>
+<summary>Is there any registration fee?</summary>
+<p>No registration fee.</p>
+</details>
+
+<details>
+<summary>Will certificates be provided?</summary>
+<p>Yes.</p>
+</details>
+
+<details>
+<summary>How can I contact organizers?</summary>
+<p>Through phone and email.</p>
+</details>
+
+</section>
+
+
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<div class="contact">
+
+<p>ABC College</p>
+<p>Hyderabad</p>
+<p>Email: abc@gmail.com</p>
+<p>Phone: 9876543210</p>
+
+<p>
+Instagram |
+LinkedIn |
+YouTube |
+Facebook
+</p>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 TechFest</p>
+
+<p>All Rights Reserved</p>
+
+<p>Designed By: Your Name</p>
+
+</footer>
+
+</body>
+</html>
