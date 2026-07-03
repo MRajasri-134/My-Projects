@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+
+    <style>
+        body{
+            margin:0;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            background:#F5F5F5;
+            font-family:Arial, sans-serif;
+        }
+
+        .border{
+            width:340px;
+            background:white;
+            padding:20px;
+            border-radius:20px;
+            box-shadow:0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .text{
+            width:100%;
+            height:90px;
+            resize:none;
+            border:none;
+            outline:none;
+            border-radius:10px;
+            background:#eeeeee;
+            padding:15px;
+            font-size:28px;
+            text-align:right;
+            box-sizing:border-box;
+            margin-bottom:20px;
+        }
+
+        .buttons{
+            display:grid;
+            grid-template-columns:repeat(4,1fr);
+            gap:10px;
+        }
+
+        button{
+            height:60px;
+            border:none;
+            border-radius:15px;
+            font-size:22px;
+            cursor:pointer;
+            background:#58CC02;
+            color:white;
+            box-shadow:0 6px 0 #46a302;
+            transition:all .12s ease;
+        }
+
+        button:active{
+            transform:translateY(6px);
+            box-shadow:0 0 0 #46a302;
+        }
+
+        .operator{
+            background:#ff9800;
+            box-shadow:0 6px 0 #d17d00;
+        }
+
+        .clear{
+            background:#ff4d4d;
+            box-shadow:0 6px 0 #cc0000;
+        }
+
+        .equal{
+            background:#2196f3;
+            box-shadow:0 6px 0 #1565c0;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="border">
+
+    <textarea id="result" class="text" readonly></textarea>
+
+    <div class="buttons">
+
+        <button class="clear"
+        onclick="document.getElementById('result').value=''">AC</button>
+
+        <button class="clear"
+        onclick="document.getElementById('result').value=document.getElementById('result').value.slice(0,-1)">C</button>
+
+        <button class="operator"
+        onclick="document.getElementById('result').value+='/'">/</button>
+
+        <button class="operator"
+        onclick="document.getElementById('result').value+='%'">%</button>
+
+        <button onclick="document.getElementById('result').value+='7'">7</button>
+
+        <button onclick="document.getElementById('result').value+='8'">8</button>
+
+        <button onclick="document.getElementById('result').value+='9'">9</button>
+
+        <button class="operator"
+        onclick="document.getElementById('result').value+='+'">+</button>
+
+        <button onclick="document.getElementById('result').value+='4'">4</button>
+
+        <button onclick="document.getElementById('result').value+='5'">5</button>
+
+        <button onclick="document.getElementById('result').value+='6'">6</button>
+
+        <button class="operator"
+        onclick="document.getElementById('result').value+='-'">−</button>
+
+        <button onclick="document.getElementById('result').value+='1'">1</button>
+
+        <button onclick="document.getElementById('result').value+='2'">2</button>
+
+        <button onclick="document.getElementById('result').value+='3'">3</button>
+
+        <button class="operator"
+        onclick="document.getElementById('result').value+='*'">×</button>
+
+        <button onclick="document.getElementById('result').value+='0'">0</button>
+
+        <button onclick="document.getElementById('result').value+='00'">00</button>
+
+        <button onclick="document.getElementById('result').value+='.'">.</button>
+
+        <button class="equal"
+        onclick="document.getElementById('result').value=eval(document.getElementById('result').value)">=</button>
+
+    </div>
+
+</div>
+
+</body>
+</html>
